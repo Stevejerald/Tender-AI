@@ -1,0 +1,6 @@
+{
+  "name": "Tender AI Pro",
+  "description": "AI-powered product suggestion system for medical tenders with self-learning capabilities and decision tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["AI reasoning", "Semantic search", "Feedback loops"]
+}

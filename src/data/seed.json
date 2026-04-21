@@ -1,0 +1,60 @@
+[
+  {
+    "s_no": 2,
+    "category": "Suture",
+    "item_code": "ACGC01 4226",
+    "product_name": "GT-CHROMIC CATGUT 1 X 76-45MM 3/8 Circle Round Body",
+    "description": "CHROMIC CATGUT 1 X 76-45MM 3/8 CIRCLE ROUND BODY  ",
+    "brand": "Aspiron",
+    "normalized_attributes": {
+      "suture_material": "Chromic Catgut",
+      "suture_size": "1",
+      "suture_length_cm": 76,
+      "needle_length_mm": 45,
+      "needle_type": "Round Bodied"
+    }
+  },
+  {
+    "s_no": 281,
+    "category": "Suture",
+    "item_code": "ME4048",
+    "product_name": "CHROMIC CATGUT 4-0 X 76-16MM 3/8 Circle Round Body ",
+    "description": "CHROMIC CATGUT 4-0 X 76-16MM 3/8 CIRCLE ROUND BODY  ",
+    "brand": "Merisoft",
+    "normalized_attributes": {
+      "suture_material": "Chromic Catgut",
+      "suture_size": "4-0",
+      "suture_length_cm": 76,
+      "needle_length_mm": 16,
+      "needle_type": "Round Bodied"
+    }
+  },
+  {
+    "s_no": 623,
+    "category": "Suture",
+    "item_code": "PCL40 3205U",
+    "product_name": "Polyglecaprone Undyed 4-0 X 45-16MM 3/8 Circle Reverse Cutting",
+    "description": "POLYGLECAPRONE UNDYED 4-0 X 45-16MM 3/8 CIRCLE REVERSE CUTTING",
+    "brand": "Filapron",
+    "normalized_attributes": {
+      "suture_material": "Poliglecaprone 25 (Monocryl)",
+      "suture_size": "4-0",
+      "suture_length_cm": 45,
+      "needle_length_mm": 16,
+      "needle_type": "Reverse Cutting"
+    }
+  },
+  {
+    "s_no": 158,
+    "category": "Mesh",
+    "item_code": "APPM1515",
+    "product_name": "GT-POLYPROPYLENE MESH (15CM X 15CM)",
+    "description": "Polypropylene Mesh for tissue support.",
+    "brand": "Aspiron",
+    "normalized_attributes": {
+      "mesh_material": "Polypropylene",
+      "mesh_width_cm": 15,
+      "mesh_length_cm": 15
+    }
+  }
+]

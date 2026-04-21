@@ -1,0 +1,60 @@
+{
+  "entities": {
+    "Product": {
+      "title": "Product",
+      "description": "A medical product from the catalog.",
+      "type": "object",
+      "properties": {
+        "item_code": { "type": "string" },
+        "product_name": { "type": "string" },
+        "category": { "type": "string" },
+        "description": { "type": "string" },
+        "normalized_attributes": { "type": "object" },
+        "brand": { "type": "string" },
+        "search_text": { "type": "string" },
+        "embedding": { "type": "array", "items": { "type": "number" } }
+      },
+      "required": ["item_code", "product_name"]
+    },
+    "Decision": {
+      "title": "Decision",
+      "description": "Admin override or substitution rule.",
+      "type": "object",
+      "properties": {
+        "original_requirement": { "type": "string" },
+        "product_code": { "type": "string" },
+        "status": { "type": "string", "enum": ["Comply", "Deviated"] },
+        "remark": { "type": "string" },
+        "userId": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "requirement_embedding": { "type": "array", "items": { "type": "number" } }
+      },
+      "required": ["original_requirement", "product_code", "status"]
+    },
+    "TenderSubmission": {
+      "title": "Tender Submission",
+      "description": "A past tender specification upload and its analysis result.",
+      "type": "object",
+      "properties": {
+        "tender_text": { "type": "string" },
+        "result": { "type": "object" },
+        "userId": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      }
+    }
+  },
+  "firestore": {
+    "products/{productId}": {
+      "schema": "Product",
+      "description": "Collection of available medical products."
+    },
+    "decisions/{decisionId}": {
+      "schema": "Decision",
+      "description": "Collection of admin decision overrides for self-learning."
+    },
+    "tenders/{tenderId}": {
+      "schema": "TenderSubmission",
+      "description": "History of tender analysis submissions."
+    }
+  }
+}
